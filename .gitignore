@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+hospital_app.db
+data/uploads/
+models/*.joblib
+static/charts/*.png
+.DS_Store
